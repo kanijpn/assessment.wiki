@@ -26,6 +26,11 @@ chrome でしか動作しません。
 [ニコニコ動画](http://www.nicovideo.jp/) リンク　[ニコニコ動画](http://www.nicovideo.jp/)
 ![]() 画像リンク ![]()
 
-|---|---|  表作成  
+|---|---| 表作成  
 |バナナ|リンゴ|  
 |　表　|　作成|
+
+```
+function square(n){
+ return n * n;
+}
